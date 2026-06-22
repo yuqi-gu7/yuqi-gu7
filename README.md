@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**yuqi-gu7/yuqi-gu7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Yuqi Gu
 
-Here are some ideas to get you started:
+Biomedical research background with interests in AI for health, biomedical data analysis, and computational approaches to clinical and translational research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently rebuilding my public portfolio and organizing selected learning notes and reproducible demo projects.
+
+## Interests
+
+- AI for health
+- Biomedical data analysis
+- Real-world medical data
+- Multi-omics and clinical research
+- Medical agents and evidence-grounded AI systems
+
+## Current Focus
+
+- Rebuilding GitHub workflow
+- Reviewing machine learning and statistics
+- Developing reproducible biomedical data analysis demos
+- Learning medical RAG and AI agent workflows
+
+## Contact
+
+Available upon request.
